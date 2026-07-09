@@ -4,4 +4,8 @@ class main
  {
    System.out.print("hello");
  }
+ static void merge()
+ {
+  System.out.print("merge file");
+ }
 }

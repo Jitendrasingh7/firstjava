@@ -4,4 +4,9 @@ class main
  {
    System.out.print("hello");
  }
+ static void first()
+{
+  System.out.print("world");
+}
+
 }
